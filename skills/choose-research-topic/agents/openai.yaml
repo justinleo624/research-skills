@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研选题与预实验"
+  short_description: "对照最接近的研究、可用数据和简单基线，筛出优先题目并设计能检验它的预实验"
+  default_prompt: "用 $choose-research-topic 结合现有数据和算力挑出最值得先试的题，告诉我什么结果会让你放弃它。"
